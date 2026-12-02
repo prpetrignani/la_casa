@@ -829,6 +829,7 @@ video {
   .video-container {
     padding: 0;
     margin-bottom: 0;
+    margin-top: 1rem;
   }
 
   .bridge-video {
@@ -836,7 +837,7 @@ video {
   }
 
   .eventi-testo {
-    padding: 2rem;
+    padding: 2rem 0 2rem 0;
   }
 
   video {
