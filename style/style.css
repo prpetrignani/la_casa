@@ -813,8 +813,8 @@ h2.section-title {
 }
 
 video {
-  width: auto;
-  height: 350px;
+  max-width: 600px;
+  height: auto;
 }
 
 .video-container {
@@ -825,11 +825,25 @@ video {
   margin-bottom: 2rem;  
 }
 
-@media (min-width: 768px) {
+@media (max-width: 640px) {
+  .video-container {
+    padding: 0;
+    margin-bottom: 0;
+  }
+
+  .bridge-video {
+    padding: 0;
+  }
+
+  .eventi-testo {
+    padding: 2rem;
+  }
+
   video {
-    width: 100px;
+    max-width: 200px;
     height: auto;
   }
+
 }
 
 #prossimi-eventi {
